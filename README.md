@@ -1,2 +1,2 @@
-# Nba-taniltsulga
+index.html
 NBA-ийн 100 тоглогчийн танилцуулга сайт
